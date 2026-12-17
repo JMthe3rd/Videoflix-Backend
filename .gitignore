@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.template
+.coverage*
+htmlcov/
+.ruff_cache/
+.DS_Store
+.idea/
+media/
+private_media/
+staticfiles/
+*.sqlite3

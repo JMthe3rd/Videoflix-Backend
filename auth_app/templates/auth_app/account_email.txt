@@ -1,0 +1,16 @@
+{% if kind == "activate" %}Confirm your email
+
+Hello,
+Thank you for registering with Videoflix. Confirm your email address:
+{{ link }}
+{% else %}Reset your password
+
+Hello,
+Follow this link to reset your password:
+{{ link }}
+This link is valid for 24 hours and can only be used once.
+{% endif %}
+If you did not request this, please ignore this email.
+
+Best regards,
+Your Videoflix team

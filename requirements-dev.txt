@@ -1,0 +1,5 @@
+-r requirements.txt
+coverage==7.18.0
+fakeredis==2.41.0
+ruff==0.17.7
+sortedcontainers==2.4.0
